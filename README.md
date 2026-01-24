@@ -10,7 +10,7 @@ Pontix blends technical precision with intentional design to create software and
 ## 🚀 What We Do
 
 ### **Custom Applications**
-We design and build tailored applications around real workflows — web, desktop, and hybrid — with an emphasis on clarity, maintainability, and long-term adaptability.
+We design and build tailored applications around real workflows — web, mobile, desktop, and hybrid — with an emphasis on clarity, maintainability, and long-term adaptability.
 
 ### **Software Audits & Consulting**
 We help organizations evaluate their systems, uncover gaps, and define clear paths forward.  
@@ -30,17 +30,17 @@ We maintain, iterate, and support the tools that teams rely on every day.
 
 Our work typically includes:
 
-- **Web & Desktop Applications**  
-  .NET · WinUI 3 · .NET MAUI · React · TypeScript
+- **Web & Mobile Applications**  
+  React-based applications designed for modern browsers, mobile experiences, and hybrid delivery.
 
 - **Back-End Architecture**  
-  ASP.NET Core · Entity Framework Core · SQLite · PostgreSQL
+  Clean APIs, data models, and application layers built for clarity, performance, and long-term maintainability.
 
 - **Design & Identity Systems**  
-  Figma · Affinity Suite · Structured UI systems
+  Structured UI systems, component libraries, and visual frameworks that scale across platforms.
 
 - **Workflow & Dev Process**  
-  GitHub · CI/CD · Versioned environments · Clean documentation practices
+  Versioned environments, thoughtful documentation, and disciplined development practices that support long-term growth.
 
 ---
 
